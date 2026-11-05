@@ -8,32 +8,32 @@ topics:
   - id: multi-agent
     name: Multi-agent coordination
     color: "#3d6db5"
-    cx: 240
-    cy: 300
-    r: 210
-    label_x: 240
-    label_y: 74
+    cx: 230
+    cy: 310
+    r: 215
+    label_x: 230
+    label_y: 70
   - id: robot-learning
     name: Robot learning
     color: "#2a8a74"
-    cx: 620
-    cy: 250
-    r: 185
-    label_x: 620
-    label_y: 50
+    cx: 585
+    cy: 255
+    r: 215
+    label_x: 585
+    label_y: 32
   - id: intent-inference
     name: Intent inference
     color: "#c2453a"
-    cx: 740
-    cy: 385
-    r: 155
-    label_x: 880
-    label_y: 578
+    cx: 760
+    cy: 420
+    r: 175
+    label_x: 895
+    label_y: 585
   - id: active-planning
     name: Active planning
     color: "#c47a1c"
-    cx: 540
-    cy: 490
-    r: 105
-    label_x: 410
-    label_y: 580
+    cx: 490
+    cy: 440
+    r: 150
+    label_x: 330
+    label_y: 590
