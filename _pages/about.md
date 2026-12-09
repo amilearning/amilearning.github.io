@@ -6,8 +6,8 @@ subtitle:
 
 profile:
   align: right
-  image: profile_nofilter.jpg
-  image_circular: true # crops the image to make it circular
+  image: personal_website_crop.png
+  image_circular: false # crops the image to make it circular
   more_info: >
     <p>Heßstr. 134</p>
     <p>80797 München</p>
