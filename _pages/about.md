@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Postdoctoral Researcher at the <a href='https://www.mirmi.tum.de/mirmi/startseite/'>Munich Institute of Robotics and Machine Intelligence (MIRMI)</a>, Technical University of Munich (TUM), and a visiting researcher in the <a href='https://www.scenerepresentations.org/'>Scene Representation Group</a> at MIT CSAIL.
+I am a Postdoctoral Researcher in the <a href='https://environmentalroboticslab.org'>Environmental Robotics Lab (ERL)</a> at the <a href='https://www.mirmi.tum.de/mirmi/startseite/'>Munich Institute of Robotics and Machine Intelligence (MIRMI)</a>, Technical University of Munich (TUM), and a visiting researcher in the <a href='https://www.scenerepresentations.org/'>Scene Representation Group</a> at MIT CSAIL.
 
 My research focuses on <b>robot learning</b>, <b>active perception</b>, and <b>adaptive</b> decision making, with the goal of enabling robots to <b>generalize</b> across tasks, environments, and embodiments.
 
